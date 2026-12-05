@@ -9,7 +9,7 @@ public:
             if(i) rm[nums[i-1]]++;
             while(r<n and r-i<k) pq.push(nums[r++]);
             while(not pq.empty() and rm[pq.top()]!=0) rm[pq.top()]--, pq.pop();
-            ans[i] = pq.empty() ? -1: pq.top();
+            ans[i] = pq.top();
         }
         return ans;
     }
