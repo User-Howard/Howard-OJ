@@ -3,10 +3,10 @@
 
 ###### 專門紀錄我的程式資料夾。
 
-`總共完成了 709 個題目。`
+`總共完成了 710 個題目。`
 
 ```
-Howard-OJ -> 709
+Howard-OJ -> 710
   SEOJ -> 44
     NA -> 4
   POJ -> 15
@@ -41,7 +41,7 @@ Howard-OJ -> 709
     110 師大附中／延平中學 競技程式讀書會 模擬競賽 III  -> 2
   VJudge -> 8
   Kattis -> 54
-  LeetCode -> 82
+  LeetCode -> 83
 ```
-`最近更新日期：Sunday, December 06, 2026`
+`最近更新日期：Monday, December 07, 2026`
 
