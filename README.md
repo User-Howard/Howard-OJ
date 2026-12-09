@@ -3,10 +3,10 @@
 
 ###### 專門紀錄我的程式資料夾。
 
-`總共完成了 711 個題目。`
+`總共完成了 712 個題目。`
 
 ```
-Howard-OJ -> 711
+Howard-OJ -> 712
   SEOJ -> 44
     NA -> 4
   POJ -> 15
@@ -15,7 +15,7 @@ Howard-OJ -> 711
     2017pre -> 3
   TODO -> 1
   NPSC -> 2
-  CSES -> 138
+  CSES -> 139
   TIOJ -> 31
   ZeroJudge -> 229
   UVA -> 25
@@ -43,5 +43,5 @@ Howard-OJ -> 711
   Kattis -> 54
   LeetCode -> 84
 ```
-`最近更新日期：Monday, December 07, 2026`
+`最近更新日期：Wednesday, December 09, 2026`
 
