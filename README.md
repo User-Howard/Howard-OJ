@@ -3,10 +3,10 @@
 
 ###### 專門紀錄我的程式資料夾。
 
-`總共完成了 714 個題目。`
+`總共完成了 715 個題目。`
 
 ```
-Howard-OJ -> 714
+Howard-OJ -> 715
   TODO -> 1
   YTP少年圖靈計畫 -> 8
     2020pre -> 5
@@ -14,7 +14,7 @@ Howard-OJ -> 714
   POJ -> 15
   ZeroJudge -> 229
   NPSC -> 2
-  LeetCode -> 86
+  LeetCode -> 87
   APCS -> 45
     2017 10 -> 4
     2024 01 -> 4
